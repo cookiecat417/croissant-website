@@ -103,3 +103,8 @@ Add each day's new words here, in your own words.
 ## Week 5, Thursday (JS)
 **Today, I replaced "open" with "toggle" so that my menu button will be able to open and close when menu button is interacted with. I also fixed the issues with my reset button which I had to, again, do a brief checkover with ChatGPT on just to see where the issue was.**
 - **classList.toggles**: Adds a class if it's missing, removes it if it's there; One button can open and close it (**openMenu.classList.toggle("open");**).
+
+## Week 6, Monday (HTML)
+- **img**: An element that puts a picture on the page; it does not use a closing tag (**<img src="../images/tupac.jpg" alt="A lovely wall of bread">**).
+- **src**: An attribute that says which picture files to show, like **src="images/tupac.jpg"**.
+- **alt**: The words that describe the picture. This is typically shown if an image cannot load (**alt ="A lovely wall of bread"**).
