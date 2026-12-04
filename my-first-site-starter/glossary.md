@@ -72,7 +72,7 @@ Add each day's new words here, in your own words.
 ## Week 4, Monday (HTML) 
 **Today I: added a new button with an ID of "reset-button".**
 
-<!-- NOTE - I probably won't write any of the "Today I:" lines unless there are no words for that day. -->
+<!-- NOTE - I probably won't write any of the "Today I:" lines unless the work for that day was a little trickier. -->
 
 ## Week 4, Tuesday (CSS) 
 - **Transition**: This makes a style happen slowly instead of immediately (**transition: all 0.5s;**).
@@ -99,3 +99,7 @@ Add each day's new words here, in your own words.
 **Today, I used JavaScript to open my menu. It took a lot longer than I expected because I realized I left `class="open"` in my nav tag instead of removing it on Monday.**
 - **classList**: The list of classes an element has right now; JavaScript can change it.
 - **classList.add**: Puts a class on an element, like: **`menu.classList.add("open")`**. Do not add (.).
+
+## Week 5, Thursday (JS)
+**Today, I replaced "open" with "toggle" so that my menu button will be able to open and close when menu button is interacted with. I also fixed the issues with my reset button which I had to, again, do a brief checkover with ChatGPT on just to see where the issue was.**
+- **classList.toggles**: Adds a class if it's missing, removes it if it's there; One button can open and close it (**openMenu.classList.toggle("open");**).
