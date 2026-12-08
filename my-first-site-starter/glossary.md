@@ -108,3 +108,8 @@ Add each day's new words here, in your own words.
 - **img**: An element that puts a picture on the page; it does not use a closing tag (**<img src="../images/tupac.jpg" alt="A lovely wall of bread">**).
 - **src**: An attribute that says which picture files to show, like **src="images/tupac.jpg"**.
 - **alt**: The words that describe the picture. This is typically shown if an image cannot load (**alt ="A lovely wall of bread"**).
+
+## Week 6, Tuesday (CSS)
+- **max-width**: The widest an element may be; It can be narrower, but never wider (**max-width: 100%;**).
+- **percent (%)**: Part of the container; 100% means 'as wide as the container'.
+- **container**: The element something sits inside (**#about**).

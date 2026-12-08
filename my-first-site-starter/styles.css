@@ -94,3 +94,12 @@ button {
 #main-nav.open {
     display: block;
 }
+
+img {
+    max-width: 100%;
+    border-radius: 8px;
+}
+
+#about {
+    max-width: 700px;
+}
