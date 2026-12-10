@@ -62,3 +62,12 @@ function changeHeadLine() {
 }
 
 heroTitle.addEventListener("mouseover", changeHeadLine);
+
+function showFact(fact) {
+
+const showFact = document.querySelector("#about-fact");
+showFact.textContent = `We bake 200 ${fact} every morning!`;
+}
+
+showFact("croissants");
+showFact("breadsticks");

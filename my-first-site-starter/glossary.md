@@ -113,3 +113,9 @@ Add each day's new words here, in your own words.
 - **max-width**: The widest an element may be; It can be narrower, but never wider (**max-width: 100%;**).
 - **percent (%)**: Part of the container; 100% means 'as wide as the container'.
 - **container**: The element something sits inside (**#about**).
+
+## Week 6, Wednesday (JS)
+- **parameter**: The placeholder. A blank in a function, named between (); filled each time the funtion is called (**showFact(fact)**).
+- **argument**: The actual value you put in the blank when you call your function, like "croissant" or "breadsticks" in showFact (**showFact("croissants"); showFact("breadsticks");**).
+
+## Week 6, Thursday (JS) 
