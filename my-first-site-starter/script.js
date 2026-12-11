@@ -65,8 +65,8 @@ heroTitle.addEventListener("mouseover", changeHeadLine);
 
 // Week 6 Day 3 (December 9th, 2026)
 function showFact(fact) {
-    const showFact = document.querySelector("#about-fact");
-    showFact.textContent = `We bake 200 ${fact} every morning!`;
+    const factText = document.querySelector("#about-fact");
+    factText.textContent = `We bake 200 ${fact} every morning!`;
 }
 
 // Week 6 Day 4 (December 10th, 2026)

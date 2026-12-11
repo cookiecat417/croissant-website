@@ -117,6 +117,7 @@ Add each day's new words here, in your own words.
 ## Week 6, Wednesday (JS)
 - **parameter**: The placeholder. A blank in a function, named between (); filled each time the funtion is called (**showFact(fact)**).
 - **argument**: The actual value you put in the blank when you call your function, like "croissant" or "breadsticks" in showFact (**showFact("croissants"); showFact("breadsticks");**).
+- **undefined**: What a blank holds when nobody gives it a value.
 
 ## Week 6, Thursday (JS) 
 **Today I almost lost it. That's all. 😁**
