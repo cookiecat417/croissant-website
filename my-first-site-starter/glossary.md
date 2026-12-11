@@ -119,3 +119,5 @@ Add each day's new words here, in your own words.
 - **argument**: The actual value you put in the blank when you call your function, like "croissant" or "breadsticks" in showFact (**showFact("croissants"); showFact("breadsticks");**).
 
 ## Week 6, Thursday (JS) 
+**Today I almost lost it. That's all. 😁**
+No words today.

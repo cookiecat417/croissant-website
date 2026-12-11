@@ -63,11 +63,24 @@ function changeHeadLine() {
 
 heroTitle.addEventListener("mouseover", changeHeadLine);
 
+// Week 6 Day 3 (December 9th, 2026)
 function showFact(fact) {
-
-const showFact = document.querySelector("#about-fact");
-showFact.textContent = `We bake 200 ${fact} every morning!`;
+    const showFact = document.querySelector("#about-fact");
+    showFact.textContent = `We bake 200 ${fact} every morning!`;
 }
 
-showFact("croissants");
-showFact("breadsticks");
+// Week 6 Day 4 (December 10th, 2026)
+function showFactOne() {
+    showFact("croissants")
+}
+
+function showFactTwo() {
+    showFact("breadsticks")
+}
+
+const factOneButton = document.querySelector("#fact-one");
+factOneButton.addEventListener("click", showFactOne);
+
+const factTwoButton = document.querySelector("#fact-two");
+factTwoButton.addEventListener("click", showFactTwo);
+
